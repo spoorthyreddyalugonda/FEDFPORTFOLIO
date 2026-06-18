@@ -1,0 +1,81 @@
+
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background-color: #6c8cbc;
+}
+header {
+  background: black;
+  color: yellowgreen;
+  padding: 30px;
+  text-align: center;
+}
+header h1{
+  color: yellow;
+}
+section {
+  padding: 40px;
+  text-align: center;
+}
+ul {
+  list-style: none;
+  padding: 0;
+}
+
+li {
+background:lightskyblue ;
+  color: white;
+  display: inline-block;
+  margin: 8px;
+  padding: 10px 15px;
+  border-radius: 8px;
+}
+.About {
+  background-color: #ffe4e6;
+}
+.projects {
+  padding: 40px;
+  background: #ffe4e6;
+  text-align: center;
+}
+
+.project-container {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 20px;
+  margin-top: 20px;
+}
+
+.project-card {
+  background: white;
+  padding: 20px;
+  border-radius: 12px;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+  transition: 0.3s;
+}
+
+.project-card:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 8px 20px rgba(0,0,0,0.2);
+}
+
+.buttons a {
+  margin: 5px;
+  padding: 8px 14px;
+  text-decoration: none;
+  background-color:yellow;
+  color: black;
+  border-radius: 6px;
+}
+
+.buttons a:hover {
+  background-color: yellow;
+}
+.contact {
+  background: white;
+}
+footer {
+  background: gray;
+  color: white;
+  padding: 15px;
+}
